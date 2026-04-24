@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Hub Ops Alert — WhatsApp Preview</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      background: #ece5dd;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .phone {
+      width: 380px;
+      background: #ece5dd;
+      border-radius: 24px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+      overflow: hidden;
+      border: 8px solid #111;
+    }
+    .header {
+      background: #075e54;
+      color: white;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .avatar {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700;
+    }
+    .header-meta { line-height: 1.2; }
+    .header-meta .name { font-weight: 600; }
+    .header-meta .status { font-size: 12px; color: #cfd8d6; }
+    .chat {
+      background: #ece5dd;
+      padding: 18px 12px;
+      min-height: 420px;
+    }
+    .bubble {
+      background: #dcf8c6;
+      padding: 10px 12px;
+      border-radius: 8px;
+      max-width: 86%;
+      box-shadow: 0 1px 0.5px rgba(0,0,0,0.13);
+      font-size: 14px;
+      line-height: 1.5;
+      color: #222;
+      position: relative;
+    }
+    .bubble::after {
+      content: "";
+      position: absolute;
+      top: 0; right: -8px;
+      border-style: solid;
+      border-width: 0 0 10px 10px;
+      border-color: transparent transparent transparent #dcf8c6;
+    }
+    .bubble .title {
+      font-weight: 600;
+      color: #075e54;
+      margin-bottom: 6px;
+    }
+    .row { margin: 4px 0; }
+    .label { font-weight: 600; }
+    .meta {
+      display: block;
+      text-align: right;
+      font-size: 11px;
+      color: #667781;
+      margin-top: 6px;
+    }
+    .risk-pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 12px;
+      color: white;
+      font-weight: 600;
+      background: #f0ad4e;
+    }
+    .risk-pill.high { background: #d9534f; }
+    .risk-pill.low { background: #5cb85c; }
+  </style>
+</head>
+<body>
+  <div class="phone">
+    <div class="header">
+      <div class="avatar">H</div>
+      <div class="header-meta">
+        <div class="name">Hub Ops Alerts</div>
+        <div class="status">automated decision agent</div>
+      </div>
+    </div>
+    <div class="chat">
+      <div class="bubble">
+        <div class="title">Hub Ops Alert</div>
+        <div class="row"><span class="label">Risk:</span> <span class="risk-pill high">High</span></div>
+        <div class="row"><span class="label">Why:</span> SLA failure likely due to weather + traffic</div>
+        <div class="row"><span class="label">Impact:</span> Delivery speed reduced by approx 40%</div>
+        <div class="row"><span class="label">Action:</span> Deploy 2 additional drivers OR prioritise express deliveries</div>
+        <span class="meta">Confidence: 85%   ·   09:42</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
